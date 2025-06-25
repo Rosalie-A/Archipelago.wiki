@@ -1,3 +1,4 @@
+# Metroid Fusion
 APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/MF-v6)
 
 ## SETUP:
