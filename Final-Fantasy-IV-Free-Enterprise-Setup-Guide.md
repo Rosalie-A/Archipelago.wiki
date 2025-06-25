@@ -1,6 +1,6 @@
 # Links:
-APWorld Download [here](https://github.com/Rosalie-A/Archipelago/releases/tag/FFIV-AP-v5)
-Free Enterprise Download [here](https://github.com/Rosalie-A/FreeEnterprise4/releases/latest)
+- APWorld Download [here](https://github.com/Rosalie-A/Archipelago/releases/tag/FFIV-AP-v5)
+- Free Enterprise Download [here](https://github.com/Rosalie-A/FreeEnterprise4/releases/latest)
 
 ## SETUP (if not playing):
 Installation instructions (if not playing).
