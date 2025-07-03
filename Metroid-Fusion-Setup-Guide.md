@@ -1,5 +1,5 @@
 # Links:
-- APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/MF-v9)
+- APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/MF-v10)
 
 ## SETUP:
 - Put the APWorld your AP install's custom_worlds folder.
