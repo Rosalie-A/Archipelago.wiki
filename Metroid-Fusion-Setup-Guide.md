@@ -1,7 +1,7 @@
 # Links:
 - APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/MF-v12)
 
-## SETUP:
+## SETUP
 - Put the APWorld your AP install's custom_worlds folder.
 - Run the Archipelago Launcher and use it to generate a template YAML
 - Edit the YAML accordingly.
