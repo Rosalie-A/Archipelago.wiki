@@ -14,5 +14,5 @@
 
 ## Important Notes
 - MARS, the underlying randomizer, is in beta and many features are subject to change in the future.
-- Check out [the changes from the vanilla game here](https://github.com/Rosalie-A/Archipelago/blob/metroidfusion/worlds/metroidfusion/rom_changes.md)
+- Check out [the changes from the vanilla game here](https://github.com/Rosalie-A/Archipelago/blob/metroidfusion/worlds/metroidfusion/docs/rom_changes.md)
 - Leave any feedback in the Metroid Fusion thread of the Future Game Design forum on the Archipelago Discord.
