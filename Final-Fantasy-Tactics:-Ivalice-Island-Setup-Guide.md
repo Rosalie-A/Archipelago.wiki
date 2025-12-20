@@ -26,3 +26,4 @@
 ## Important Notes
 - Check out [the changes from the vanilla game here](https://github.com/Rosalie-A/Archipelago/wiki/Metroid-Fusion-Notes#changes-from-vanilla)
 - Leave any feedback in the Final Fantasy Tactics Ivalice Island channel of the Future Game Design forum in the Archipelago Discord.
+- Check out the [How to Play Guide](https://github.com/Rosalie-A/Archipelago/wiki/FFT-How-To-Play), the [Changes from Vanilla](https://github.com/Rosalie-A/Archipelago/wiki/FFT-Changes-from-vanilla), and the [Known Issues List](https://github.com/Rosalie-A/Archipelago/wiki/FFT-Known-Issues)
