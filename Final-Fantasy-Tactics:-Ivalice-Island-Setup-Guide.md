@@ -9,37 +9,20 @@
 - A US copy of Final Fantasy Tactics
 - - The MD5 hash will be "b156ba386436d20fd5ed8d37bab6b624"
 
-## Configuring your YAML file
+# Links:
+- APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/FFT-v0.1.0)
 
-### What is a YAML file and why do I need one?
+## SETUP
+- Put the APWorld your AP install's custom_worlds folder.
+- Run the Archipelago Launcher and use it to generate a template YAML
+- Edit the YAML accordingly.
+- Give your YAML to whoever's generating and they put it in their Players folder and run ArchipelagoGenerate.exe.
+- Have that person give you the .apmetfus file corresponding to your player slot.
+- Open your .apfftii file with Archipelago. It should prompt you for your legally acquired Final Fantasy Tactics USA ISO. Select it.
+- Wait for your game to patch. The Bizhawk Client should open automatically with the Bizhawk Client connector lua running. 
+- - You may be prompted to select an emulator to open the patched ROM with. You'll want EmuHawk.exe in your Bizhawk install directory.
+- Connect the Bizhawk Client to the game server, and enjoy playing.
 
-Your YAML file contains a set of configuration options which provide the generator with information about how it should
-generate your game. Each player of a multiworld will provide their own YAML file. This setup allows each player to enjoy
-an experience customized for their taste, and different players in the same multiworld can all have different options.
-
-### Where do I get a YAML file?
-
-You can customize your options by visiting the 
-[Final Fantasy Tactics Ivalice Island Options Page](/games/Final Fantasy Tactics Ivalice Island/player-options)
-
-## Joining a MultiWorld Game
-
-### Obtain your PS1 patch file
-
-When you join a multiworld game, you will be asked to provide your YAML file to whoever is hosting. Once that is done,
-the host will provide you with either a link to download your data file, or with a zip file containing everyone's data
-files. Your data file should have a `.apfftii` extension.
-
-Double-click on your `.apfftii` file to start your client and start the ROM patch process. 
-Once the process is finished, the client and the emulator will be started automatically (if you associated the extension
-to the emulator as recommended).
-
-### Connect to the Multiserver
-
-Once both the client and the emulator are started, you must connect them. Within the emulator click on the "Tools"
-menu and select "Lua Console". Click the folder button or press Ctrl+O to open a Lua script.
-
-Navigate to your Archipelago install folder and open `data/lua/connector_bizhawk_generic.lua`.
-
-To connect the client to the multiserver simply put `<address>:<port>` on the textfield on top and press enter (if the
-server uses password, type in the bottom textfield `/connect <address>:<port> [password]`)
+## Important Notes
+- Check out [the changes from the vanilla game here](https://github.com/Rosalie-A/Archipelago/wiki/Metroid-Fusion-Notes#changes-from-vanilla)
+- Leave any feedback in the Final Fantasy Tactics Ivalice Island channel of the Future Game Design forum in the Archipelago Discord.
