@@ -1,0 +1,2 @@
+- Final Fantasy Tactics
+- - [https://github.com/Rosalie-A/Archipelago/wiki/Final-Fantasy-Tactics:-Ivalice-Island-Setup-Guide]
