@@ -1,3 +1,4 @@
 - Final Fantasy Tactics
 - - [Setup Guide](https://github.com/Rosalie-A/Archipelago/wiki/Final-Fantasy-Tactics:-Ivalice-Island-Setup-Guide)
 - - [Changes from vanilla](https://github.com/Rosalie-A/Archipelago/wiki/FFT-Changes-from-vanilla)
+- - [How to Play](https://github.com/Rosalie-A/Archipelago/wiki/FFT-How-To-Play)
