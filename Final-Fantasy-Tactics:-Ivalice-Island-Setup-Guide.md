@@ -11,6 +11,7 @@
 
 # Links:
 - APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/FFT-v0.1.0)
+- Poptracker pack download link: [here](https://github.com/Rosalie-A/FFTII-Tracker/releases/tag/FFTIITracker-v0.1.0)
 
 ## SETUP
 - Put the APWorld your AP install's custom_worlds folder.
