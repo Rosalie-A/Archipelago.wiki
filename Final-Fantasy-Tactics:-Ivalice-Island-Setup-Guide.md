@@ -10,8 +10,8 @@
 - - The MD5 hash will be "b156ba386436d20fd5ed8d37bab6b624"
 
 # Links:
-- APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/FFT-v0.1.0)
-- Poptracker pack download link: [here](https://github.com/Rosalie-A/FFTII-Tracker/releases/tag/FFTIITracker-v0.1.0)
+- APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/FFT-v0.2.0)
+- Poptracker pack download link: [here](https://github.com/Rosalie-A/FFTII-Tracker/releases/latest)
 
 ## SETUP
 - Put the APWorld your AP install's custom_worlds folder.
