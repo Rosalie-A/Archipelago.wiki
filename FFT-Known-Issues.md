@@ -11,3 +11,6 @@ vanilla job unlock requirements, not which jobs you've been sent through the mul
 an incorrect sprite. These do not affect gameplay.
 - When receiving inventory items while in the formation screen, you have to re-sort your inventory or
 re-enter the formation screen for new items to be equippable.
+- If you invite a character of a job you don't have unlocked when jobs are shuffled into the pool, they 
+will behave slightly oddly. You will be unable to change their job back to their origin job and attempting 
+to change their job can cause minor graphical and text glitches.
