@@ -211,6 +211,7 @@ and Formation 4 as well as the Rare battle require eight.
 - Yuguo Woods 3 (from Riovanes Castle)
 - Araguay Woods 3 (from Dorter Trade City)
 - Zigolis Swamp 3 (from Lionel Castle)
+- Poeskas Lake 2 (from Limberry Castle)
 
 
 ## Floatiball Family
