@@ -72,6 +72,7 @@
 - [Ghoul Family](#ghoul-family)
 - [Floatiball Family](#floatiball-family)
 - [Juravis Family](#juravis-family)
+- [Uribo Family](#uribo-family)
 - [Woodman Family](#woodman-family)
 - [Bull Demon Family](#bull-demon-family)
 - [Morbol Family](#morbol-family)
