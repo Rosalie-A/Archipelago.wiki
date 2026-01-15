@@ -232,6 +232,7 @@ and Formation 4 as well as the Rare battle require eight.
 - Bervenia Volcano 3 (from Riovanes Castle)
 - Bariaus Valley Rare
 - Germinas Peak 3 (from Zarghidas Trade City)
+- Goland Underground Passage (when sidequests are enabled)
 
 
 ## Juravis Family
