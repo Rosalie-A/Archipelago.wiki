@@ -87,7 +87,7 @@ items, bonus gil items, and bonuses of spendable JP for all units in your roster
 
 ### Zodiac Stones
 The **Zodiac Stones** required to reach Murond Death City can be customized. The amount in the pool and amount
-required can be adjusted between one and thirteen each. If the number required is more than the number in the pool, 
+required can be adjusted between one and thirteen each. If the number required is set to more than the number in the pool, 
 additional **Zodiac Stones** will be added to the pool to make up the difference.
 
 **Zodiac Stone** placement can also be customized. 
@@ -128,6 +128,8 @@ then hatching another of the same family can be required.
 
 If disabled, poaching monsters will not provide a multiworld item.
 
+When Enemy Randomizer is enabled, poach locations will additionally require Mediator to be logically accessible.
+
 Regardless of the setting chosen, a monster's normal Poach rewards will be available from Fur Shops.
 
 ### Logical Difficulty
@@ -136,7 +138,14 @@ A certain number of each are logically required for battles as you progress thro
 minimum amount of options before being required to take on a fight. Higher difficulties will logically require fewer
 **Progressive Shop Level** items and job items, with Extreme requiring none at all: player beware!
 
+When Enemy Randomizer is enabled, this also affects the difficulty of enemies that can be randomized into.
+
 ### Filler Item Weights
 These options adjust the weighting of filler items in the multiworld item pool. Setting a category to a weight of zero
 will ensure it does not appear in the item pool, unless all categories are set to zero, in which case an even amount of
 each will be chosen.
+
+### Enemy Randomizer
+These options enable and customize enemy randomizer. While earlier battles will be weighted to have easier enemies, do note that randomizing enemies can wildly vary the difficulty. Randomization respects your Logical Difficulty setting: you will be more likely to see harder enemies earlier on harder difficulties.
+
+When Poach Locations are enabled, Mediator will be an additional logical requirement for accessing poaches, due to how monster families are randomized. The `/poach_locations [monster name]` command in the client will inform you where a given family can be located in your game.
