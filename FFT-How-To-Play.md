@@ -19,6 +19,7 @@
 - - [Poach Locations](#poach-locations)
 - - [Logical Difficulty](#logical-difficulty)
 - - [Filler Item Weights](#filler-item-weights)
+- - [Enemy Randomizer](#enemy-randomizer)
 
 ## Concepts
 
@@ -146,6 +147,6 @@ will ensure it does not appear in the item pool, unless all categories are set t
 each will be chosen.
 
 ### Enemy Randomizer
-These options enable and customize enemy randomizer. While earlier battles will be weighted to have easier enemies, do note that randomizing enemies can wildly vary the difficulty. Randomization respects your Logical Difficulty setting: you will be more likely to see harder enemies earlier on harder difficulties.
+These options enable and customize enemy randomization. While earlier battles will be weighted to have easier enemies, do note that randomizing enemies can wildly vary the difficulty. Randomization respects your Logical Difficulty setting: you will be more likely to see harder enemies earlier on harder difficulties.
 
 When Poach Locations are enabled, Mediator will be an additional logical requirement for accessing poaches, due to how monster families are randomized. The `/poach_locations [monster name]` command in the client will inform you where a given family can be located in your game.
