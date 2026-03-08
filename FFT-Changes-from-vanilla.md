@@ -9,6 +9,7 @@
 - Character recruitments and Ramza job upgrades are accessed by pressing L2 while on a location dot.
 - The goal of the game is still to travel to Murond Death City and defeat Altima. 
   - However, in order to unlock the way there, a number of Zodiac Stones must be acquired first from the multiworld.
+  - Murond Death City is located at a World Map dot to the north of the Deep Dungeon.
 - Character recruitments, shop inventory unlocks, jobs, and Ramza's unique Squire job are unlocked as multiworld items.
 - Characters are recruited with no equipment and in their base job at job level 2.
   - However, they will receive the benefit of JP Boon items obtained prior to their recruitment.
