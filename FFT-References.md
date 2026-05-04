@@ -329,7 +329,7 @@ and Formation 4 as well as the Rare battle require eight.
 
 ### Behemoth
 - Bervenia Volcano 2 (from Zeklaus Desert)
-- Bariaus Valley 3 (from Golgorand Execution Site)
+- Bariaus Valley 3 (from Lionel Castle)
 - Doguola Pass 1 (from Bervenia Free City)
 - Poeskas Lake 1 (from Limberry Castle)
 
