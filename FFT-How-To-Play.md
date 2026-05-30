@@ -45,7 +45,7 @@ Once enough are collected, the route to Murond Death City will appear connecting
 
 ### Zodiac Stones
 Depending on your options, up to thirteen Zodiac Stones can be in the item pool, and up to thirteen can be required to
-unlock Murond Death City. Aside from unlocking the route there, Zodiac Stones have no effect.
+unlock the route from Deep Dungeon to Murond Death City. Aside from unlocking the route there, Zodiac Stones have no effect.
 
 ### Passes
 In order to access locations beyond Gallione, Passes are required. For example, to access the region of Fovoham, the 
@@ -53,7 +53,8 @@ In order to access locations beyond Gallione, Passes are required. For example, 
  
 Simply having a **Pass** isn't necessarily enough. For some regions, you will also need the **Pass** for adjoining 
 regions. For example, traveling to Lionel requires the **Lionel Pass**, of course, but you will also need the 
-**Lesalia Pass** or **Murond Pass** as those regions lie between Gallione and Lionel.
+**Lesalia Pass** or **Murond Pass** as those regions lie between Gallione and Lionel. Similarly, traveling to 
+the Deep Dungeon or Murond Death City locations requires not just the **Murond Pass**, but the **Lionel Pass**
 
 A full list of what locations belong to what regions can be found in the [References document](./references.md).
 
