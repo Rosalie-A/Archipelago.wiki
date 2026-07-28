@@ -8,6 +8,7 @@
 - The built-in Bizhawk client, which can be installed [here](https://github.com/ArchipelagoMW/Archipelago/releases)
 - A US copy of Final Fantasy Tactics
 - - The MD5 hash will be "b156ba386436d20fd5ed8d37bab6b624"
+- Your legally acquired US PS1 bios firmware.
 
 # Links:
 - APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/FFT-v0.3.1)
