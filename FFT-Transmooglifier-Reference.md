@@ -8,6 +8,7 @@
 - [Librarian](#librarian)
 - [Dark Magician](#dark-magician)
 - [Vampire Lord](#vampire-lord)
+- [Sage](#sage)
 
 ## Preface
 Transmooglifier is a setting you can enable to change Rad, Alicia, and Lavian into special units with unique custom jobs. There are a number of jobs, and a different one will be picked at random for each from the list you have specified in your settings (by default, all are options. If you specify fewer than three, the ones you specify will be guaranteed and the remainder will be picked at random from the full list). Transmooglifier jobs are not all guaranteed to be the same power level, but should hopefully all be usable and interesting.
@@ -204,6 +205,7 @@ The Vampire Lord is skilled in both swordplay and debilitation with the unique a
 
 ### Equips:
 - Swords
+- Cloth
 - Instruments
 - Hats
 - Armor
@@ -215,3 +217,26 @@ The Vampire Lord is skilled in both swordplay and debilitation with the unique a
 - Lifebreak
 - Bio 2 (Slow)
 - Despair 2
+
+## Sage
+The Vampire Lord is skilled in both swordplay and debilitation with the unique ability to create wild thralls of their foes. Just watch out for those wooden stakes and holy water.
+
+### Innate Abilities:
+- Half of MP
+
+### Equips:
+- Rods
+- Staves
+- Books
+- Hats
+- Robes
+
+### Skillset: High Magic
+- Holy
+- Flare
+- Flare 2
+- Midgar Swarm
+- Quake
+- Melt
+- Tornado
+- Grand Cross
