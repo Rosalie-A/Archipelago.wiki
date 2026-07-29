@@ -219,7 +219,7 @@ The Vampire Lord is skilled in both swordplay and debilitation with the unique a
 - Despair 2
 
 ## Sage
-The Vampire Lord is skilled in both swordplay and debilitation with the unique ability to create wild thralls of their foes. Just watch out for those wooden stakes and holy water.
+The Sage is a magic user focused on only the highest levels of power. Boasting both strong magical power and powerful skills, the Sage is a cannon you point at your enemies to make them go away...as long as you keep that MP loaded!
 
 ### Innate Abilities:
 - Half of MP
