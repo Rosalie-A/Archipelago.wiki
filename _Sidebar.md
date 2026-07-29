@@ -4,3 +4,4 @@
   - [How to Play](https://github.com/Rosalie-A/Archipelago/wiki/FFT-How-To-Play)
   - [Known Issues](https://github.com/Rosalie-A/Archipelago/wiki/FFT-Known-Issues)
   - [References](https://github.com/Rosalie-A/Archipelago/wiki/FFT-References)
+  - [Transmooglifier](https://github.com/Rosalie-A/Archipelago/wiki/FFT-Transmooglifier-Reference)
