@@ -2,24 +2,26 @@
 
 ## Table of Contents
 - [Concepts](#concepts)
-- - [Introduction](#introduction)
-- - [Controls](#controls)
-- - [Goal](#goal)
-- - [Zodiac Stones](#zodiac-stones)
-- - [Passes](#passes)
-- - [Jobs](#jobs)
-- - [Shop Inventory](#shop-inventory)
-- - [Character Recruitment](#character-recruitments)
-- - [Ramza's Squire Job](#ramzas-squire-job)
+  - [Introduction](#introduction)
+  - [Controls](#controls)
+  - [Goal](#goal)
+  - [Zodiac Stones](#zodiac-stones)
+  - [Passes](#passes)
+  - [Jobs](#jobs)
+  - [Shop Inventory](#shop-inventory)
+  - [Character Recruitment](#character-recruitments)
+  - [Ramza's Squire Job](#ramzas-squire-job)
 - [Options](#options)
-- - [Zodiac Stones](#zodiac-stones-1)
-- - [Final Battles](#final-battles)
-- - [Job Unlocks](#job-unlocks)
-- - [Rare Battles](#rare-battles)
-- - [Poach Locations](#poach-locations)
-- - [Logical Difficulty](#logical-difficulty)
-- - [Filler Item Weights](#filler-item-weights)
-- - [Enemy Randomizer](#enemy-randomizer)
+  - [Zodiac Stones](#zodiac-stones-1)
+  - [Final Battles](#final-battles)
+  - [Job Unlocks](#job-unlocks)
+  - [Rare Battles](#rare-battles)
+  - [Poach Locations](#poach-locations)
+  - [Logical Difficulty](#logical-difficulty)
+  - [Filler Item Weights](#filler-item-weights)
+  - [Enemy Randomizer](#enemy-randomizer)
+  - [Vanilla Changes](#vanilla-changes)
+  - [Transmooglifier](#transmooglifier)
 
 ## Concepts
 
@@ -108,6 +110,9 @@ Lost Sacred Precincts, Graveyard of Airships 1, Graveyard of Airships 2. On the 
 Graveyard of Airships 2 fight against Altima must be completed. The other five fights are relocated to Orbonne 
 Monastery.
 
+Regardless of this setting, an optional alternate final battle is available instead of the Graveyard of Airships 2 fight.
+This is never required,, but is available for those wishing to test their skills.
+
 ### Job Unlocks
 If enabled, jobs and job unlocks will be items and locations in the multiworld. You will begin the game with just the
 **Squire** job unlocked. Meeting the requirements for a unit to unlock a job will instead send a location check. For
@@ -132,7 +137,8 @@ If disabled, poaching monsters will not provide a multiworld item.
 
 When Enemy Randomizer is enabled, poach locations will additionally require Mediator to be logically accessible.
 
-Regardless of the setting chosen, a monster's normal Poach rewards will be available from Fur Shops.
+Regardless of the setting chosen, a monster's Poach rewards can be randomized with the Randomize Poach Rewards option
+and are available at the Fur Shop as normal.
 
 ### Logical Difficulty
 This setting affects the placement of job items (when Job Unlocks are enabled) and **Progressive Shop Level** items.
@@ -145,9 +151,26 @@ When Enemy Randomizer is enabled, this also affects the difficulty of enemies th
 ### Filler Item Weights
 These options adjust the weighting of filler items in the multiworld item pool. Setting a category to a weight of zero
 will ensure it does not appear in the item pool, unless all categories are set to zero, in which case an even amount of
-each will be chosen.
+each will be chosen. When Poach Rewards or Move-Find Item Tile Rewards are randomized to Weighted or Weighted Split, this
+setting also affects the value of rewards randomized by those settings.
 
 ### Enemy Randomizer
 These options enable and customize enemy randomization. While earlier battles will be weighted to have easier enemies, do note that randomizing enemies can wildly vary the difficulty. Randomization respects your Logical Difficulty setting: you will be more likely to see harder enemies earlier on harder difficulties.
 
 When Poach Locations are enabled, Mediator will be an additional logical requirement for accessing poaches, due to how monster families are randomized. The `/poach_locations [monster name]` command in the client will inform you where a given family can be located in your game.
+
+### Move-Find Item Randomizer
+These options control the randomization of Move-Find Item (MFI) tile rewards. When enabled, each MFI tile becomes a multiworld location,
+sending out a location once the item is discovered. Optionally, the ingame rewards present for each tile can be randomized as well. The Move-Find Item Logic setting adjusts what is needed to discover MFI tile rewards, and is effective even without making MFI tiles multiworld locations.
+
+### Vanilla Changes
+These options control whether various changes from vanilla behavior are applied.
+
+- `SwordskillUsersSwordsOnly`: When set, this makes swordskill users (Holy Knight, Divine Knight etc.) able to only use swords and knightswords from their normal weapon set. This is most impactful for enemy randomizer, where enemy swordskill users can no longer come with weapons preventing them from using their skillsets. This is not enabled by default.
+- `MateriaBladeNotRequired`: When set, this makes the Limit command abilities require any sword, instead of specifically the Materia Blade. This is enabled by default.
+- `RandomMagicHitsIncreased`: When set, this makes Truth and Un-Truth command abilities, as well as Holy Bracelet, hit ten times in their target area instead of six, as in the War of the Lions and The Ivalice Chronicles versions. This is enabled by default.
+- `ImprovedShops`: When set, this adds a basic Katana and Polearm to early castle shop inventories, as well as making the Romanda and Mythril Gun items available for purchase at trade cities. This is enabled by default.
+
+### Transmooglifier
+These options control a feature creating new jobs for Rad, Alicia, and Lavian. When enabled, they become special units with fixed sprites
+and [custom unique jobs](https://github.com/Rosalie-A/Archipelago/wiki/FFT-Transmooglifier-Reference) chosen from a pool defined by the Transmooglifier Options setting. When picking jobs, three unique jobs from the pool in Transmooglifier Options will be chosen. If not enough jobs are provided in this setting, then the ones present will be chosen and the remainder will be picked from the pool at large.
