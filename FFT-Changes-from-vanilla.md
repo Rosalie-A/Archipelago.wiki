@@ -16,5 +16,7 @@
 - The Deep Dungeon is fully lit.
 - Rafa and Malak's unique abilities now can hit up to ten times (like in the War of the Lions 
 and Ivalice Chronicles versions).
+  - This can be adjusted with options.
 - Cloud can use Limit with any sword, not just the Materia Blade.
+  - This can be adjusted with options
 - You can fast forward through event text by holding X.
