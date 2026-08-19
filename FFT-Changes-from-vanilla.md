@@ -2,7 +2,7 @@
 
 - The world map is no longer unlocked through linear story progression.
   - Instead, regional passes must be acquired to unlock the locations in those regions
-  - The regions are Gallione (where you start by default), Fovoham, Lesalia, Lionel, Zeltennia, Limberry, and Murond.
+  - The regions are Gallione (where you start), Fovoham, Lesalia, Lionel, Zeltennia, Limberry, and Murond.
 - Story and sidequest battles are now accessed through pressing R2 while on their associated location dot.
 - Randomly occuring battles no longer happen.
   - Instead, they are accessed by holding Circle while traveling to their location dot.
