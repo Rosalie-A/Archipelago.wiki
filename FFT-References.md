@@ -91,6 +91,9 @@ The number following the battlefield is the formation number for that direction.
 beginning of the game. Formation 2 requires two **Progressive Shop Levels** to be obtained, Formation 3 requires five,
 and Formation 4 as well as the Rare battle require eight.
 
+Additionally, this is only applicable when Enemy Randomizer is disabled and only partially so when only story battles
+are randomized under that setting. Consult the `/poach_location` command in the client in those cases.
+
 ## Chocobo Family
 
 ### Yellow Chocobo
