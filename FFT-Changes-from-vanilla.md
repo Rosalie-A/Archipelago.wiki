@@ -19,4 +19,6 @@ and Ivalice Chronicles versions).
   - This can be adjusted with options.
 - Cloud can use Limit with any sword, not just the Materia Blade.
   - This can be adjusted with options
+- Shops have been slightly adjusted, with an earlier Katana and Polearm, and guns are available at trade cities.
+  - This can be adjusted with options.
 - You can fast forward through event text by holding X.
