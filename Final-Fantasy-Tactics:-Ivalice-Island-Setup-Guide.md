@@ -11,7 +11,7 @@
 - Your legally acquired US PS1 bios firmware.
 
 # Links:
-- APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/FFT-v0.3.1)
+- APWorld download link: [here](https://github.com/Rosalie-A/Archipelago/releases/tag/FFT-v0.4.0)
 - Poptracker pack download link: [here](https://github.com/Rosalie-A/FFTII-Tracker/releases/latest)
 
 ## SETUP
