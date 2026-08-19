@@ -163,6 +163,8 @@ When Poach Locations are enabled, Mediator will be an additional logical require
 These options control the randomization of Move-Find Item (MFI) tile rewards. When enabled, each MFI tile becomes a multiworld location,
 sending out a location once the item is discovered. Optionally, the ingame rewards present for each tile can be randomized as well. The Move-Find Item Logic setting adjusts what is needed to discover MFI tile rewards, and is effective even without making MFI tiles multiworld locations.
 
+It's rare, though possible, for enemies to trigger an MFI tile (such as an enemy Chemist having Move-Find Item equipped). If this happens, while you will not receive the ingame reward for the tile, the multiworld check will still be sent out.
+
 ### Vanilla Changes
 These options control whether various changes from vanilla behavior are applied.
 
