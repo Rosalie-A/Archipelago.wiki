@@ -377,7 +377,7 @@ are randomized under that setting. Consult the `/poach_location` command in the 
 - Bariaus Hill Rare
 
 ### Tiamat
-- Bariaus Hill Rare
+- Bariaus Valley Rare
 
 # Location and Item Group Names
 
